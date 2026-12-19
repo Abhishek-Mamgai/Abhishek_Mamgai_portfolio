@@ -1,9 +1,9 @@
 // ── Typed Effect ──
 const phrases = [
+  'Software Engineer · CS & DSA Core.',
   'AI/ML Engineer in the making.',
-  'Full Stack Developer.',
-  'DSA Problem Solver.',
-  'CS Undergrad · Builder · Thinker.'
+  'Full Stack Developer · End-to-End.',
+  'Shipping Models into Real Products.'
 ];
 let pi = 0, ci = 0, del = false;
 const tel = document.getElementById('typed');
